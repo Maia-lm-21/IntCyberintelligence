@@ -1,0 +1,106 @@
+{
+  "type": "bundle",
+  "id": "bundle--ed6ecb05-4e9f-476e-af33-9a01b305f905",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25997f6b-db16-4b4f-9cef-6d5eaa5dbcc5",
+      "created": "2026-12-14T11:27:59Z",
+      "modified": "2026-12-14T11:27:59Z",
+      "name": "[ANDMAL] Suspected SMSMALWARE_BIIGE Activity",
+      "description": "Flow classified with 82.32% confidence. Target consumer: Mobile Security Analyst / Incident Responder (MDM/EDR).",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '0.0.0.0' AND network-traffic:dst_port = 0]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-14T11:27:59Z",
+      "confidence": 82,
+      "x_mitre_tactic": "Command and Control (TA0037)",
+      "x_mitre_technique_id": "T1437",
+      "x_mitre_technique_name": "Application Layer Protocol",
+      "x_activity_context": "N/A"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80842903-7b15-4d4e-8899-86542ff17e7c",
+      "created": "2026-12-14T11:27:59Z",
+      "modified": "2026-12-14T11:27:59Z",
+      "name": "[ANDMAL] Suspected ADWARE_GOOLIGAN Activity",
+      "description": "Flow classified with 82.57% confidence. Target consumer: Mobile Security Analyst / Incident Responder (MDM/EDR).",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '0.0.0.0' AND network-traffic:dst_port = 0]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-14T11:27:59Z",
+      "confidence": 83,
+      "x_mitre_tactic": "Command and Control (TA0037)",
+      "x_mitre_technique_id": "T1437",
+      "x_mitre_technique_name": "Application Layer Protocol",
+      "x_activity_context": "N/A"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b37812d5-fc61-4f83-9518-9b8209a27052",
+      "created": "2026-12-14T11:27:59Z",
+      "modified": "2026-12-14T11:27:59Z",
+      "name": "[ANDMAL] Suspected ADWARE_GOOLIGAN Activity",
+      "description": "Flow classified with 98.50% confidence. Target consumer: Mobile Security Analyst / Incident Responder (MDM/EDR).",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '0.0.0.0' AND network-traffic:dst_port = 0]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-14T11:27:59Z",
+      "confidence": 99,
+      "x_mitre_tactic": "Command and Control (TA0037)",
+      "x_mitre_technique_id": "T1437",
+      "x_mitre_technique_name": "Application Layer Protocol",
+      "x_activity_context": "N/A"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fd0007b-f47a-4056-951d-adfde4099e44",
+      "created": "2026-12-14T11:27:59Z",
+      "modified": "2026-12-14T11:27:59Z",
+      "name": "[ANDMAL] Suspected RANSOMWARE_CHARGER Activity",
+      "description": "Flow classified with 92.75% confidence. Target consumer: Mobile Security Analyst / Incident Responder (MDM/EDR).",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '0.0.0.0' AND network-traffic:dst_port = 0]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-14T11:27:59Z",
+      "confidence": 93,
+      "x_mitre_tactic": "Command and Control (TA0037)",
+      "x_mitre_technique_id": "T1437",
+      "x_mitre_technique_name": "Application Layer Protocol",
+      "x_activity_context": "N/A"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ebc54a8-951f-4b86-904e-9921effd1a4f",
+      "created": "2026-12-14T11:27:59Z",
+      "modified": "2026-12-14T11:27:59Z",
+      "name": "[ANDMAL] Suspected SMSMALWARE_SMSSNIFFER Activity",
+      "description": "Flow classified with 80.91% confidence. Target consumer: Mobile Security Analyst / Incident Responder (MDM/EDR).",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '0.0.0.0' AND network-traffic:dst_port = 0]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-14T11:27:59Z",
+      "confidence": 81,
+      "x_mitre_tactic": "Command and Control (TA0037)",
+      "x_mitre_technique_id": "T1437",
+      "x_mitre_technique_name": "Application Layer Protocol",
+      "x_activity_context": "N/A"
+    }
+  ]
+}

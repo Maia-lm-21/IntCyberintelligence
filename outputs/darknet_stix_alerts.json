@@ -1,0 +1,106 @@
+{
+  "type": "bundle",
+  "id": "bundle--e1afc632-f69c-4123-b9b3-9bafc7974e94",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9689933-4693-4fae-9b64-adaab22b83ed",
+      "created": "2026-12-13T00:12:03Z",
+      "modified": "2026-12-13T00:12:03Z",
+      "name": "[DARKNET] Suspected VPN Activity",
+      "description": "Flow classified with 99.98% confidence. Target consumer: SOC Analyst (Tier 1/2) / Threat Hunter.",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '209.148.205.16' AND network-traffic:dst_port = 80]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-13T00:12:03Z",
+      "confidence": 100,
+      "x_mitre_tactic": "Command and Control (TA0011)",
+      "x_mitre_technique_id": "T1572",
+      "x_mitre_technique_name": "Protocol Tunneling",
+      "x_activity_context": "Video-Streaming"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cc3357b-dd29-4355-950e-240ec8f39ce8",
+      "created": "2026-12-13T00:12:03Z",
+      "modified": "2026-12-13T00:12:03Z",
+      "name": "[DARKNET] Suspected VPN Activity",
+      "description": "Flow classified with 99.98% confidence. Target consumer: SOC Analyst (Tier 1/2) / Threat Hunter.",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '198.7.63.141' AND network-traffic:dst_port = 53]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-13T00:12:03Z",
+      "confidence": 100,
+      "x_mitre_tactic": "Command and Control (TA0011)",
+      "x_mitre_technique_id": "T1572",
+      "x_mitre_technique_name": "Protocol Tunneling",
+      "x_activity_context": "Chat"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb705071-0dfb-4416-b50b-137642828e93",
+      "created": "2026-12-13T00:12:03Z",
+      "modified": "2026-12-13T00:12:03Z",
+      "name": "[DARKNET] Suspected VPN Activity",
+      "description": "Flow classified with 99.99% confidence. Target consumer: SOC Analyst (Tier 1/2) / Threat Hunter.",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '131.202.244.3' AND network-traffic:dst_port = 53]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-13T00:12:03Z",
+      "confidence": 100,
+      "x_mitre_tactic": "Command and Control (TA0011)",
+      "x_mitre_technique_id": "T1572",
+      "x_mitre_technique_name": "Protocol Tunneling",
+      "x_activity_context": "Audio-Streaming"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d308a349-b9bf-48e2-8cc8-2b6dabc1c325",
+      "created": "2026-12-13T00:12:03Z",
+      "modified": "2026-12-13T00:12:03Z",
+      "name": "[DARKNET] Suspected VPN Activity",
+      "description": "Flow classified with 92.54% confidence. Target consumer: SOC Analyst (Tier 1/2) / Threat Hunter.",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '173.194.76.127' AND network-traffic:dst_port = 19305]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-13T00:12:03Z",
+      "confidence": 93,
+      "x_mitre_tactic": "Command and Control (TA0011)",
+      "x_mitre_technique_id": "T1572",
+      "x_mitre_technique_name": "Protocol Tunneling",
+      "x_activity_context": "Audio-Streaming"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a021c5b2-9066-4227-a773-ad8965876b65",
+      "created": "2026-12-13T00:12:03Z",
+      "modified": "2026-12-13T00:12:03Z",
+      "name": "[DARKNET] Suspected VPN Activity",
+      "description": "Flow classified with 100.00% confidence. Target consumer: SOC Analyst (Tier 1/2) / Threat Hunter.",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[network-traffic:dst_ref.value = '131.202.244.3' AND network-traffic:dst_port = 53]",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-13T00:12:03Z",
+      "confidence": 100,
+      "x_mitre_tactic": "Command and Control (TA0011)",
+      "x_mitre_technique_id": "T1572",
+      "x_mitre_technique_name": "Protocol Tunneling",
+      "x_activity_context": "Audio-Streaming"
+    }
+  ]
+}

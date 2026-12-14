@@ -1,0 +1,12 @@
+# Datasets & Caches (exceed GitHub 100MB limit)
+Datasets/
+data/
+*.csv
+*.CSV
+
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
